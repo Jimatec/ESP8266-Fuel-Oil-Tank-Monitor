@@ -1,0 +1,2 @@
+# Home Assistant
+Enable the MQTT integration and discovery (default prefix `homeassistant`). Firmware publishes four discovery sensors automatically: Distance Fioul (cm), Hauteur Fioul (cm), Volume Fioul (L), Niveau Fioul (%). No manual YAML required for discovery. State topic: `homeassistant/jauge_fioul/state`. Entity IDs depend on your installation. Fixed discovery identifiers and MQTT client ID must be changed for multiple devices. Retained state has no availability timeout in this version; check freshness separately.
