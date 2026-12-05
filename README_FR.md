@@ -5,6 +5,17 @@
 ## Présentation
 Jauge ultrasonique pour cuve rectangulaire de fioul domestique, avec Wemos D1, JSN-SR04T, MQTT Discovery et Home Assistant. Le support original en PLA est en service depuis environ 2023, sans dégradation observée après trois ans (retour de l’auteur, non qualification).
 
+## Autres applications
+
+Bien qu'initialement conçu et testé pour une cuve de fioul domestique, ce système de mesure ultrasonique sans contact peut également être utilisé pour d'autres liquides compatibles, notamment :
+
+- Les récupérateurs d'eau de pluie
+- Les réserves d'eau
+- Les cuves d'arrosage
+- Les réservoirs d'autres liquides compatibles
+
+Les dimensions de la cuve sont paramétrables depuis l'interface Web intégrée. Le programme actuel calcule le volume pour une cuve rectangulaire. Les autres applications n'ont pas été testées par l'auteur.
+
 ## Installation
 Installer Arduino IDE, le cœur ESP8266, PubSubClient et ArduinoJson (API v6). Sélectionner la carte Wemos D1 correspondant au matériel. Ouvrir le sketch dans `firmware/Jauge_Fioul_MQTT_V5/`, renseigner les identifiants Wi-Fi et MQTT et adapter l’adresse IP statique, passerelle, DNS et masque. Téléverser par USB. Configurer les dimensions intérieures de la cuve et l’offset via `/config` (cm). Les dimensions par défaut sont celles du prototype, pas des valeurs universelles. Activer MQTT Discovery dans Home Assistant.
 
