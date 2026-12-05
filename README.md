@@ -163,9 +163,9 @@ Consult a qualified professional about applicable tank requirements.
 
 ## License
 
-- Firmware: MIT License.
-- Original 3D design (STL): CC BY 4.0.
-- Documentation and photographs: CC BY 4.0.
+- Firmware: [MIT License](LICENSE).
+- Original 3D design (STL): [CC BY 4.0](LICENSE-CC-BY-4.0.md).
+- Documentation and photographs: [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 
 Reuse, modification and commercial use are permitted
 under the terms of the respective licenses.
