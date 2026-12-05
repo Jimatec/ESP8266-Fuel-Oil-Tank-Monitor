@@ -32,12 +32,18 @@ Aucune authentification Web ou OTA ; MQTT non chiffré. Réseau local de confian
 [Wiring / Câblage](hardware/README.md) · [STL](hardware/3D-printing/ultrasonic-sensor-mount.stl) · [MQTT](home-assistant/README.md)
 
 ## Photos
-![Build 1](images/build-01.jpg)
-![Build 2](images/build-02.jpg)
-![Build 3](images/build-03.jpg)
-![Build 4](images/build-04.jpg)
-![Build 5](images/build-05.jpg)
-![Build 6](images/build-06.jpg)
+
+<p align="center">
+  <img src="images/build-01.jpg" width="220" alt="Project photo 1">
+  <img src="images/build-02.jpg" width="220" alt="Project photo 2">
+  <img src="images/build-03.jpg" width="220" alt="Project photo 3">
+</p>
+
+<p align="center">
+  <img src="images/build-04.jpg" width="220" alt="Project photo 4">
+  <img src="images/build-05.jpg" width="220" alt="Project photo 5">
+  <img src="images/build-06.jpg" width="220" alt="Project photo 6">
+</p>
 
 ## Licence
 
