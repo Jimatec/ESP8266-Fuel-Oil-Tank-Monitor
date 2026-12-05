@@ -5,6 +5,17 @@
 ## Overview
 Ultrasonic monitor for a rectangular domestic heating oil tank, using a Wemos D1, JSN-SR04T, MQTT Discovery and Home Assistant. The original PLA mount has been in service since approximately 2023 with no observed degradation after three years (author’s field experience, not formal qualification).
 
+## Other applications
+
+Although originally designed and tested for domestic heating oil tanks, this non-contact ultrasonic monitoring system can also be used for other compatible liquids, including:
+
+- Rainwater harvesting tanks
+- Water storage tanks
+- Garden irrigation tanks
+- Other compatible liquid storage tanks
+
+Tank dimensions are configurable through the embedded web interface. The current firmware calculates the liquid volume for rectangular tanks. Other applications have not been tested by the author.
+
 ## Installation
 Install Arduino IDE, the ESP8266 core, PubSubClient and ArduinoJson (v6 API). Select the Wemos D1 board matching your hardware. Open the sketch in `firmware/Jauge_Fioul_MQTT_V5/`, enter your Wi-Fi and MQTT credentials and adjust the example static IP, gateway, DNS and subnet. Upload over USB. Set internal tank dimensions and sensor offset in `/config` (cm). Default dimensions are prototype settings, not universal values. Enable MQTT Discovery in Home Assistant.
 
