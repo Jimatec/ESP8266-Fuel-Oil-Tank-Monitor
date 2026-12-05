@@ -1,1 +1,0 @@
-Proposed licensing, pending author approval: MIT for firmware; CC BY 4.0 for original STL (https://creativecommons.org/licenses/by/4.0/). Do not treat this proposal as a grant of rights.
