@@ -138,7 +138,7 @@ Available measurements include:
 - Liquid height
 - Remaining volume in litres
 - Tank filling percentage
-- Wi-Fi signal strength
+- Wi-Fi signal strength (RSSI) is also available in the MQTT JSON payload.
 
 [MQTT and Home Assistant documentation](home-assistant/README.md)
 
