@@ -82,6 +82,10 @@ Arduino OTA is also available.
 
 The sketch is named V5 and reports V5.1 at startup.
 
+<p align="center">
+  <img src="images/web-interface.jpg" width="500" alt="Embedded web interface">
+</p>
+
 ## Hardware
 
 | Component | Description |
@@ -137,6 +141,10 @@ Available measurements include:
 - Wi-Fi signal strength
 
 [MQTT and Home Assistant documentation](home-assistant/README.md)
+
+<p align="center">
+  <img src="images/home-assistant.jpg" width="420" alt="Home Assistant fuel oil monitoring dashboard">
+</p>
 
 ## Safety and limitations
 
