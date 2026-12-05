@@ -39,5 +39,16 @@ Aucune authentification Web ou OTA ; MQTT non chiffré. Réseau local de confian
 ![Build 5](images/build-05.jpg)
 ![Build 6](images/build-06.jpg)
 
-## License / Licence
-Proposed MIT license for firmware; proposed CC BY 4.0 for original STL. Author approval required before publication.
+## Licence
+
+- Programme Arduino : licence MIT.
+- Conception 3D originale (STL) : CC BY 4.0.
+- Documentation et photographies : CC BY 4.0.
+
+La réutilisation, la modification et l'utilisation
+commerciale sont autorisées conformément aux
+conditions des licences respectives.
+
+Merci de conserver la mention de l'auteur original.
+
+Copyright (c) 2026 JIMATEC
