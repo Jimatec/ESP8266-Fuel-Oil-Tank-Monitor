@@ -24,6 +24,32 @@ Cinq lectures, au moins deux valides entre 15 et 250 cm, médiane et offset, fil
 
 ## Interface
 `/` état, `/json` données, `/config` réglages EEPROM, `/update` téléversement du binaire .bin. Arduino OTA également disponible. Le sketch porte le nom V5 et affiche V5.1 au démarrage.
+<p align="center">
+  <img src="images/web-interface.jpg" width="500" alt="Interface Web embarquée">
+</p>
+
+## Intégration Home Assistant
+
+Grâce à MQTT Discovery, les capteurs sont automatiquement
+créés dans Home Assistant.
+
+Les principales mesures disponibles sont :
+
+- Distance mesurée par le capteur ultrasonique
+- Hauteur de liquide dans la cuve
+- Volume restant en litres
+- Niveau de remplissage en pourcentage
+
+Ces données permettent de créer un tableau de bord,
+de suivre l'évolution du stock de fioul, de calculer
+la consommation et de définir des alertes de niveau bas.
+
+<p align="center">
+  <img src="images/home-assistant.jpg" width="420" alt="Tableau de bord Home Assistant">
+</p>
+
+Pour plus de détails sur la configuration MQTT,
+consulter la [documentation Home Assistant](home-assistant/README.md).
 
 ## Sécurité et limites
 Aucune authentification Web ou OTA ; MQTT non chiffré. Réseau local de confiance isolé uniquement, aucune exposition Internet. Ne jamais publier les identifiants réels. Les mesures MQTT retenues peuvent devenir obsolètes en cas de panne. Montage non certifié ATEX ; ne pas installer dans une zone exigeant du matériel certifié. Compatibilité chimique, étanchéité et sécurité du montage non qualifiées. Ne pas utiliser comme protection anti-débordement ou dispositif de sécurité. Vérifier les exigences applicables à la cuve avec un professionnel.
@@ -47,9 +73,9 @@ Aucune authentification Web ou OTA ; MQTT non chiffré. Réseau local de confian
 
 ## Licence
 
-- Programme Arduino : licence MIT.
-- Conception 3D originale (STL) : CC BY 4.0.
-- Documentation et photographies : CC BY 4.0.
+- Programme Arduino : [licence MIT](LICENSE).
+- Conception 3D originale (STL) : [CC BY 4.0](LICENSE-CC-BY-4.0.md).
+- Documentation et photographies : [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 
 La réutilisation, la modification et l'utilisation
 commerciale sont autorisées conformément aux
