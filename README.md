@@ -161,9 +161,18 @@ Available measurements include:
 
 Consult a qualified professional about applicable tank requirements.
 
-## License / Licence
+## License
 
-Proposed MIT license for firmware; proposed CC BY 4.0 for original STL. Author approval required before publication.
+- Firmware: MIT License.
+- Original 3D design (STL): CC BY 4.0.
+- Documentation and photographs: CC BY 4.0.
+
+Reuse, modification and commercial use are permitted
+under the terms of the respective licenses.
+
+Please retain the original author attribution.
+
+Copyright (c) 2026 JIMATEC
 
 ## Support the project
 
